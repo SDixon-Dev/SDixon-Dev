@@ -36,7 +36,6 @@ I'm building a portfolio of software development and data analytics projects whi
 |---------|-------------|--------|
 | 🐍 Python Fundamentals | Python programming challenges demonstrating problem solving and testing | ✅ Complete |
 | ☕ Java Fundamentals | Java programming challenges demonstrating object-oriented programming, testing and core language concepts | ✅ Complete |
-| 🌱 GitHub Foundations | Git & GitHub workflows, branching, pull requests and repository management | 🔄 In Progress |
 | 📂 Git Introduction | Interactive introduction to Git version control | ✅ Complete |
 | 📊 Python Problem Sets | Python challenge tasks covering programming fundamentals, data analysis and visualisation | ✅ Complete |
 | 🎥 Movie Review Sentiment Analysis | NLP project analysing movie reviews using Python | ✅ Complete |
@@ -50,10 +49,11 @@ I'm building a portfolio of software development and data analytics projects whi
 
 | Project | Description | Progress |
 |---------|-------------|----------|
-| 📋 Process Automation Tool | Workflow automation application for task sheet processing and dashboard management | 📅 Repository Coming Soon |
-| 🎬 Personal Media Library Manager | Desktop application for managing a personal film collection | 📝 Planning |
-| 🗄 Farmfoods Database System | Relational SQL database with administration console | 📅 Repository Coming Soon |
+| 📋 Process Automation Tool | Workflow automation application for task sheet processing and dashboard management | 🔄 In Progress |
+| 🎬 Personal Media Library Manager | Desktop application for managing a personal film collection | 🔄 In Progress ||
+| 🌱 GitHub Foundations | Git & GitHub workflows, branching, pull requests and repository management | 🔄 In Progress |
 | 📊 Combat Elite Data Analysis | Data cleaning and analysis project using gameplay datasets | 📅 Repository Coming Soon |
+| 🗄 Farmfoods Database System | Relational SQL database with administration console | 📅 Repository Coming Soon 
 
 ---
 
