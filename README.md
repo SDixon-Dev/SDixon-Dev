@@ -52,7 +52,7 @@ I'm building a portfolio of software development and data analytics projects whi
 | 📋 Process Automation Tool | Workflow automation application for task sheet processing and dashboard management | 🔄 In Progress |
 | 🎬 Personal Media Library Manager | Desktop application for managing a personal film collection | 🔄 In Progress ||
 | 🌱 GitHub Foundations | Git & GitHub workflows, branching, pull requests and repository management | 🔄 In Progress |
-| 📊 Combat Elite Data Analysis | Data cleaning and analysis project using gameplay datasets | 📅 Repository Coming Soon |
+| 📊 Combat Elite Data Analysis | Data cleaning and analysis project using gameplay datasets | 🔄 In Progress |
 | 🗄 Farmfoods Database System | Relational SQL database with administration console | 📅 Repository Coming Soon 
 
 ---
