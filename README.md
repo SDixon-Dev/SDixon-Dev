@@ -1,99 +1,99 @@
-# Hi, I'm Sean 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Sean Dixon: Computer Science graduate, data and software" width="100%">
+</p>
 
-**Computer Science Graduate | Software Engineer | Data Analyst**
+<p align="center">
+  <a href="https://www.linkedin.com/in/sean-dixon-246622256/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0F2742?style=for-the-badge&labelColor=2A9D8F" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Based_in-UK_(Midlands)-0F2742?style=for-the-badge&labelColor=2A9D8F" alt="Based in the UK Midlands">
+  <img src="https://img.shields.io/badge/Now_building-SQL_Server_database-0F2742?style=for-the-badge&labelColor=F4A261" alt="Now building a SQL Server database">
+</p>
 
-I'm building a portfolio of software development and data analytics projects while expanding my skills in cloud technologies, machine learning and artificial intelligence.
+## About me
 
----
+I'm a Computer Science graduate (BSc Hons, 2:1) working as a Supplier Engagement Advisor at **Valpak**, where I work with supplier compliance data every day. I'm building towards a data analyst role, one project at a time.
 
-## 👨‍💻 About Me
+My rule for this portfolio: **I write the code I want to be judged on.** I use AI as a tutor and reviewer, not as the author, and every project gets a README that explains the decisions behind it.
 
-**🎓 Education:** BSc (Hons) Computer Science (2:1)
+## Now building
 
-**💼 Interests:** Software Engineering • Data Analytics • Artificial Intelligence
+**[sql-media-library](https://github.com/SDixon-Dev/sql-media-library)**: a SQL Server database designed from scratch for my home film collection. The data comes from my [Python media library app](https://github.com/SDixon-Dev/python-personal-media-library), which pulled 406 films from the TMDB and OMDb APIs.
 
-**🌱 Current Focus:** Building projects, strengthening Python & SQL, learning cloud technologies
+| Stage | What it covers | Status |
+|---|---|---|
+| 1. Basics | Schema design, ER diagram, tables and keys | In progress |
+| 2. Joins | Querying across films, people and editions | Next |
+| 3. Complex queries | Aggregates, window functions, views | Planned |
+| 4. Cleansing | Loading ~4,000 cast rows into a clean, normalised design | Planned |
+| 5. Automation | Stored procedures, error handling and tests | Planned |
+| 6. To and fro | Power BI reporting and an API on top of the database | Planned |
 
-**📍 Location:** United Kingdom
+## Tech stack
 
----
+**Main focus**
 
-## 🛠 Tech Stack
+<img src="https://img.shields.io/badge/Python-0F2742?style=flat-square&logo=python&logoColor=F4A261" alt="Python">
+<img src="https://img.shields.io/badge/SQL_Server-0F2742?style=flat-square" alt="SQL Server">
+<img src="https://img.shields.io/badge/T--SQL-0F2742?style=flat-square" alt="T-SQL">
+<img src="https://img.shields.io/badge/pandas-0F2742?style=flat-square&logo=pandas&logoColor=F4A261" alt="pandas">
+<img src="https://img.shields.io/badge/NumPy-0F2742?style=flat-square&logo=numpy&logoColor=F4A261" alt="NumPy">
+<img src="https://img.shields.io/badge/Matplotlib-0F2742?style=flat-square" alt="Matplotlib">
+<img src="https://img.shields.io/badge/Excel-0F2742?style=flat-square" alt="Excel">
+<img src="https://img.shields.io/badge/Power_BI_(learning)-2A9D8F?style=flat-square" alt="Power BI (learning)">
 
-| Category | Technologies |
-|----------|--------------|
-| **Languages** | Python • Java • SQL • JavaScript • HTML • CSS • TypeScript |
-| **Data** | Pandas • NumPy • Matplotlib • IBM SPSS |
-| **Tools** | Git • GitHub • Salesforce • SAP WM • Microsoft 365 |
+**Also used in projects**
 
----
+<img src="https://img.shields.io/badge/TypeScript-0F2742?style=flat-square&logo=typescript&logoColor=F4A261" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-0F2742?style=flat-square&logo=react&logoColor=F4A261" alt="React">
+<img src="https://img.shields.io/badge/Java-0F2742?style=flat-square" alt="Java">
+<img src="https://img.shields.io/badge/C%23_/_ASP.NET_Core-0F2742?style=flat-square" alt="C# / ASP.NET Core">
+<img src="https://img.shields.io/badge/HTML_&_CSS-0F2742?style=flat-square&logo=html5&logoColor=F4A261" alt="HTML and CSS">
+<img src="https://img.shields.io/badge/IBM_SPSS-0F2742?style=flat-square" alt="IBM SPSS">
 
-## 🚀 Portfolio
+**Tools**
 
-### Completed Projects
+<img src="https://img.shields.io/badge/Git-0F2742?style=flat-square&logo=git&logoColor=F4A261" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-0F2742?style=flat-square&logo=github&logoColor=F4A261" alt="GitHub">
+<img src="https://img.shields.io/badge/SSMS-0F2742?style=flat-square" alt="SQL Server Management Studio">
+<img src="https://img.shields.io/badge/HubSpot-0F2742?style=flat-square&logo=hubspot&logoColor=F4A261" alt="HubSpot">
+<img src="https://img.shields.io/badge/Salesforce-0F2742?style=flat-square" alt="Salesforce">
+<img src="https://img.shields.io/badge/SAP_WM-0F2742?style=flat-square" alt="SAP WM">
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| 🐍 Python Fundamentals | Python programming challenges demonstrating problem solving and testing | ✅ Complete |
-| ☕ Java Fundamentals | Java programming challenges demonstrating object-oriented programming, testing and core language concepts | ✅ Complete |
-| 📂 Git Introduction | Interactive introduction to Git version control | ✅ Complete |
-| 📊 Python Problem Sets | Python challenge tasks covering programming fundamentals, data analysis and visualisation | ✅ Complete |
-| 🎥 Movie Review Sentiment Analysis | NLP project analysing movie reviews using Python | ✅ Complete |
-| 🥽 VR Skills Development System | Final year dissertation exploring VR-assisted skills development | ✅ Complete |
-| 🌐 Responsive front-end Website | HTML, CSS & JavaScript website designed to specification | ✅ Complete |
-| 📝 Java Word Processor | Java Swing word processor demonstrating OOP, file handling and text editing functionality | ✅ Complete |
+## Projects
 
----
+### Data and analysis
 
-### 🚧 In Development
+| Project | What it does | Built with | Status |
+|---|---|---|---|
+| [Combat Elite data analysis](https://github.com/SDixon-Dev/python-combat-elite-game-data-analysis) | Player engagement, match performance and monetisation analysis for a multiplayer game | Python, pandas, Power BI | Adding Power BI pages and tests |
+| [Movie review analysis](https://github.com/SDixon-Dev/python-movie-review-analysis) | Sorts film reviews into positive and negative and finds their top collocations | Python, NLP | Complete, upgrade planned |
+| [Google Local dataset system](https://github.com/SDixon-Dev/python-google-local-dataset-processing-system) | Stores, queries and analyses several related Google Local datasets | Python | Complete, dashboard planned |
+| [VR motion analysis](https://github.com/SDixon-Dev/python-VR-motion-analysis-system) | Final-year dissertation: a VR prototype comparing weapons-based sports movements | Python | Complete |
 
-| Project | Description | Progress |
-|---------|-------------|----------|
-| 📋 Process Automation Tool | Workflow automation application for task sheet processing and dashboard management | 🔄 In Progress |
-| 🎬 Personal Media Library Manager | Desktop application for managing a personal film collection | 🔄 In Progress ||
-| 🌱 GitHub Foundations | Git & GitHub workflows, branching, pull requests and repository management | 🔄 In Progress |
-| 📊 Combat Elite Data Analysis | Data cleaning and analysis project using gameplay datasets | 🔄 In Progress |
-| 🗄 Farmfoods Database System | Relational SQL database with administration console | 📅 Repository Coming Soon 
+### Software
 
----
+| Project | What it does | Built with | Status |
+|---|---|---|---|
+| [Process automation tool](https://github.com/SDixon-Dev/typescript-process-automation-tool) | Manages task workflows from CSV uploads, with a dashboard | TypeScript, React | Adding tests |
+| [Personal media library](https://github.com/SDixon-Dev/python-personal-media-library) | Desktop app for my film collection, fed by the TMDB and OMDb APIs | Python, SQLite | Complete, feeds the SQL project |
+| [ASP.NET content management system](https://github.com/SDixon-Dev/aspnet-content-management-system) | Website with a custom CMS, SQL Server database and image uploads | C#, ASP.NET Core MVC | Complete |
+| [Java word processor](https://github.com/SDixon-Dev/java-basic-word-processor) | Notepad-style editor that opens, edits and saves RTF files | Java, Swing | Complete |
+| [Robot Juice website](https://github.com/SDixon-Dev/HTML-website-Robot-Juice) | Responsive website built to a design specification | HTML, CSS, JavaScript | Complete |
+| [Python problem sets](https://github.com/SDixon-Dev/python-problem-sets) | Mini-applications solving a range of programming problems | Python | Complete |
 
-## 📜 Certifications
+## What's next
+
+- **Now:** SQL Server foundations through the media library database
+- **Spring 2027:** data cleansing, stored procedures, then Power BI reports on my own database
+- **Later in 2027:** tests and automated checks on my existing projects, three short written papers on my analysis work, and a new retail database project built from scratch
+
+## Certifications
 
 | Certification | Provider | Status |
-|--------------|----------|--------|
-| 🤖 Google AI Essentials | Coursera | ✅ Completed |
-| 📈 Digital Marketing | Hubspot | ✅ Completed |
-| 🌱 GitHub Foundations | GitHub | 🔄 In Progress |
+|---|---|---|
+| Google AI Essentials | Coursera | Complete |
+| Digital Marketing | HubSpot Academy | Complete |
+| SQL and data analysis learning path | LinkedIn Learning | In progress |
 
----
-
-## 🎯 2026 Goals
-
-- Build a professional software engineering portfolio
-- Complete cloud certifications
-- Develop AI and machine learning projects
-- Contribute to open-source software
-- Continue learning modern development practices
-
----
-
-## 📫 Connect
-
-**LinkedIn:** https://www.linkedin.com/in/sean-dixon-246622256/
-
-Thanks for visiting my profile!
-
-<!--
-**SDixon-Dev/SDixon-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://img.shields.io/badge/Thanks_for_visiting-0F2742?style=for-the-badge&labelColor=F4A261" alt="Thanks for visiting">
+</p>
